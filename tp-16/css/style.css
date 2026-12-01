@@ -1,0 +1,4 @@
+body { background: #eef2f7; }
+
+/* limito el tamaño de la imagen para que no sea gigante en pantallas grandes */
+#gato { max-height: 60vh; }
